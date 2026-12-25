@@ -43,7 +43,7 @@ The base is open. Features that teams and companies need are paid.
 - **Good for:** developer tools and business software where one person starts alone and a company joins later.
 - **Not for:** projects where the paid part would have to be something every user needs.
 - **What it costs:** there is no platform fee for the model itself. You pay normal payment fees, for example [5% + 50¢ on Polar's free plan](https://polar.sh/resources/pricing). You also need a clear line between free and paid. GitLab publishes [its rules for this](https://handbook.gitlab.com/handbook/product/product-processes/tiering-guidance-for-features/): the tier depends on who the likely buyer is, such as one developer, a manager or an executive.
-- **Real example:** Sidekiq is a free background job tool for Ruby. Its author, Mike Perham, sells extra features and support as [Sidekiq Pro, listed at $995 a year](https://sidekiq.org/products/pro/), and a larger Enterprise version. He [says](https://www.indiehackers.com/interview/sidekiq-6e71309457) he first sold $50 commercial licences and that this brought in very little.
+- **Real example:** Sidekiq is a free background job tool for Ruby. Its author, Mike Perham, sells extra features and support as [Sidekiq Pro, listed at $995 a year](https://sidekiq.org/products/pro/), and a larger Enterprise version. He [wrote in 2012](https://mikeperham.com/2012/08/26/the-sidekiq-experiment-part-i) that he first sold $50 commercial licences.
 - **First step today:** read [Sidekiq's commercial FAQ](https://github.com/sidekiq/sidekiq/wiki/Commercial-FAQ) and note what is paid and what stays free.
 - **What goes wrong:** moving a free feature behind a payment. Users feel cheated, and someone can copy the last free version and continue it. Charge for new things instead.
 
@@ -93,7 +93,7 @@ Get paid for fixing listed issues in other people's projects.
 
 - **Good for:** developers who read new code quickly and want paid work with a clear finish line.
 - **Not for:** anyone who needs a stable income. Someone else may finish the same issue before you.
-- **What it costs:** the platform may take a fee, and the rules differ. Algora's fee depends on the plan, so check [its pricing page](https://algora.io/pricing) first. On Opire the [minimum bounty is $20](https://docs.opire.dev/rewards/pricing). Opire tracks the reward, but the people involved arrange the payment, and [a claim is not paid automatically](https://docs.opire.dev/overview/getting-started).
+- **What it costs:** the platform may take a fee, and the rules differ. Algora's fee depends on the plan, so check it on [its site](https://algora.io) before you start. On Opire the [minimum bounty is $20](https://docs.opire.dev/rewards/pricing). Opire tracks the reward, but the people involved arrange the payment, and [a claim is not paid automatically](https://docs.opire.dev/overview/getting-started).
 - **Real example:** Golem Cloud keeps a [public bounty board on Algora](https://algora.io/golemcloud/home), where contributors earn when their pull requests are merged.
 - **First step today:** open [Opire](https://app.opire.dev/home) or [Algora](https://algora.io/) and choose one issue in a language you know well.
 - **What goes wrong:** sending quick AI-written pull requests that nobody tested. Maintainers close them and may block you. Read the project's rules on AI help, and say when you used it.

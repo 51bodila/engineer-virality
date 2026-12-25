@@ -73,7 +73,7 @@ A brand pays to be in the episode.
 - **What it costs:** You can contact brands yourself for free. The disclosure rules are not optional.
   - On YouTube you must [tick the paid promotion box](https://support.google.com/youtube/answer/154235?hl=en). These videos are removed from the YouTube Kids app.
   - In the United States, the FTC says the disclosure must be [in the video, not only in the description](https://www.ftc.gov/business-guidance/resources/disclosures-101-social-media-influencers). Your own country may have more rules.
-  - YouTube also has [Creator Partnerships](https://support.google.com/youtube/answer/9385307?hl=en&co=GENIE.CountryCode%3DUS), where brands can find you. You must be 18 or older, in a supported country, and in the Partner Program with ad revenue sharing.
+  - YouTube also has [Creator Partnerships](https://support.google.com/youtube/answer/9385307?hl=en&co=GENIE.CountryCode%3DUS), where brands can find you. You must be 18 or older, in a supported country, in the Partner Program, and have no active Community Guidelines strikes.
 - **First step today:** List 10 brands that fit your story. Read [YouTube's paid promotion rules](https://support.google.com/youtube/answer/154235?hl=en) before you write to them.
 - **What goes wrong:** The creator sends the same message to 200 brands. A short message with one episode idea for one brand works better, and it is not spam.
 
@@ -190,7 +190,7 @@ Put a finished film or series on streaming services.
 - **Not for:** A trailer, one short clip, or work with music and voices you did not license.
 - **What it costs:**
   - Filmhub pays you [80% of what it receives from the channels](https://help.filmhub.com/en/articles/2663772-filmhub-revenue-share) and keeps 20%.
-  - It has [a free plan](https://help.filmhub.com/plans). Paid plans start at [$499 a year](https://help.filmhub.com/october-2026-changes), and your share stays the same.
+  - It has [a free plan](https://help.filmhub.com/plans). Paid plans start at [$499 a year](https://help.filmhub.com/october-2026-changes).
   - A title must be [longer than 2 minutes, and a show needs at least 2 episodes per season](https://help.filmhub.com/how-to-submit-your-title-to-qc). You also need English SDH captions, artwork, and rights for at least 12 months.
   - Filmhub [accepts titles made fully or partly with AI](https://help.filmhub.com/en/articles/2663759-review-our-content-policy). Each channel still decides for itself.
 - **First step today:** Read the [Filmhub submission list](https://help.filmhub.com/how-to-submit-your-title-to-qc) and mark what is missing in your film.

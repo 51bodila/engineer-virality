@@ -9,7 +9,7 @@ Hand over the code, domain and users for one payment.
 - **Good for:** a working product with real users or sales that you no longer want to run.
 - **Not for:** a project with no users, or code you can't prove you own.
 - **What it costs:**
-  - [Acquire.com](https://help.acquire.com/how-much-does-it-cost-to-sell) charges by asking price: $25 a month plus 8% at closing (up to $250,000), $50 a month plus 7% ($250,000 to $1M), $100 a month plus 6% (above $1M). You pay the closing fee only if you sell.
+  - [Acquire.com](https://help.acquire.com/how-much-does-it-cost-to-sell) charges by [asking price](https://help.acquire.com/subscription-terms): $25 a month plus 8% at closing (up to $250,000), $50 a month plus 7% ($250,000 to $1M), $100 a month plus 6% (above $1M). You pay the closing fee only if you sell.
   - [Microns](https://www.microns.io/pricing) has no listing fee. It lists asking prices from $1K to $1M. The success fee is 10% from $1K, 8% from $10K and 6% from $100K.
   - [Flippa](https://flippa.com/sell) takes 10% of the final price on self-service sales. [Self-service packages](https://flippa.com/free-valuation) start at $29 for 60 days, for asking prices up to $100K. Broker plans cost extra, so read the [pricing page](https://flippa.com/pricing) first.
   - [Escrow.com](https://www.escrow.com/domains) holds the buyer's money until the handover is done. The standard domain fee is 2.6% up to $5,000, with a $50 minimum, and the rate drops for bigger deals.
